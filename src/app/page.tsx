@@ -782,7 +782,7 @@ export default function Home() {
                 
                 {/* Group image */}
                 <motion.div 
-                  className="absolute top-16 left-1/2 transform -translate-x-1/2 z-10 flex items-center justify-center"
+                  className="absolute top-16 left-0 right-0 z-10 flex items-center justify-center"
                   animate={{ 
                     scale: [1, 1.05, 1],
                     rotate: [0, 2, -2, 0]
@@ -928,9 +928,6 @@ export default function Home() {
                           <span className="text-xs px-2 py-1 rounded-full font-medium" style={{ background: `${colors.accent}15`, color: colors.accent }}>
                             ✓ {t.trueFalse}
                           </span>
-                          <span className="text-xs px-2 py-1 rounded-full font-medium" style={{ background: `${colors.accent}15`, color: colors.accent }}>
-                            ✓ {t.fillBlank}
-                          </span>
                         </div>
                       </div>
                     </div>
@@ -988,15 +985,6 @@ export default function Home() {
                           </span>
                           <span className="text-xs px-2 py-1 rounded-full font-medium" style={{ background: `${colors.gold}15`, color: colors.gold }}>
                             ✓ {t.trueFalse}
-                          </span>
-                          <span className="text-xs px-2 py-1 rounded-full font-medium" style={{ background: `${colors.gold}15`, color: colors.gold }}>
-                            ✓ {t.fillBlank}
-                          </span>
-                          <span className="text-xs px-2 py-1 rounded-full font-medium" style={{ background: `${colors.gold}15`, color: colors.gold }}>
-                            ✓ {t.imageQuestions}
-                          </span>
-                          <span className="text-xs px-2 py-1 rounded-full font-medium" style={{ background: `${colors.gold}15`, color: colors.gold }}>
-                            ✓ {t.matching}
                           </span>
                         </div>
                       </div>
