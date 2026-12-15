@@ -1,0 +1,9 @@
+node_modules/
+.next/
+out/
+.cache/
+.local/
+.npm/
+.env*.local
+uploads/
+tsconfig.tsbuildinfo
